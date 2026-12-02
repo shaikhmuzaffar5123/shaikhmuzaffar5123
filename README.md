@@ -39,3 +39,15 @@ Looking for an opportunity as a Python Backend Developer where I can contribute 
 
 - **GitHub:** https://github.com/shaikhmuzaffar5123
 - **Portfolio:** https://muzaffar-portfolio-inky.vercel.app/
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shaikhmuzaffar5123&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shaikhmuzaffar5123&layout=compact&theme=tokyonight)
+
+## 🔗 Connect With Me
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge)](https://muzaffar-portfolio-inky.vercel.app/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/shaikhmuzaffar5123)
