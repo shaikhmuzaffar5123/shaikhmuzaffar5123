@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Muzaffar Shaikh 👋
 
-<!--
-**shaikhmuzaffar5123/shaikhmuzaffar5123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python Backend Developer | MCA Graduate
 
-Here are some ideas to get you started:
+I'm a passionate Python Backend Developer interested in building scalable web applications and REST APIs. I enjoy learning new technologies and solving real-world problems through coding.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 **Portfolio:** https://muzaffar-portfolio-inky.vercel.app/
+
+📍 **Location:** Ahmedabad, Gujarat, India
+
+## 💻 Technical Skills
+
+- **Languages:** Python, C, C++
+- **Backend:** Django, FastAPI
+- **Databases:** MongoDB, SQL
+- **Frontend:** HTML, CSS, React
+- **Tools:** Git, GitHub, VS Code, Postman
+
+## 🚀 Featured Projects
+
+### 1. IntelliPlace – Smart Internship and Placement Management System
+- Developed a platform to manage student internships and placement activities.
+- Backend: Python, FastAPI
+- Database: MongoDB
+- [View Project](https://github.com/shaikhmuzaffar5123/IntelliPlace)
+
+### 2. My Daily Hisab – Expense Tracker
+- An expense management application to track income and daily expenses.
+- Features include offline-first data handling and transaction management.
+- Backend: FastAPI, MongoDB
+- Frontend: React
+- [View Project](https://github.com/shaikhmuzaffar5123/My-Daily-Hisab)
+
+## 🎯 Career Goal
+
+Looking for an opportunity as a Python Backend Developer where I can contribute my skills, learn from experienced developers, and grow professionally.
+
+## 📫 Connect With Me
+
+- **GitHub:** https://github.com/shaikhmuzaffar5123
+- **Portfolio:** https://muzaffar-portfolio-inky.vercel.app/
